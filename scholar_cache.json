@@ -1,17 +1,17 @@
 {
-  "citations": 1426,
+  "citations": 1433,
   "h_index": 16,
   "i10_index": 21,
   "pub_count": 43,
   "top_papers": [
     {
       "title": "A realistic fish-habitat dataset to evaluate algorithms for underwater visual analysis",
-      "citations": 307,
+      "citations": 309,
       "year": "2020"
     },
     {
       "title": "Computer vision and deep learning for fish classification in underwater habitats: A survey",
-      "citations": 204,
+      "citations": 205,
       "year": "2022"
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "title": "Applications of deep learning in fish habitat monitoring: A tutorial and survey",
-      "citations": 109,
+      "citations": 110,
       "year": "2024"
     },
     {
