@@ -1,7 +1,7 @@
 {
-  "citations": 1433,
+  "citations": 1449,
   "h_index": 16,
-  "i10_index": 21,
+  "i10_index": 23,
   "pub_count": 43,
   "top_papers": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "title": "Adaptive deep learning framework for robust unsupervised underwater image enhancement",
-      "citations": 126,
+      "citations": 129,
       "year": "2025"
     },
     {
