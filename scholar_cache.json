@@ -1,22 +1,22 @@
 {
-  "citations": 1449,
+  "citations": 1462,
   "h_index": 16,
   "i10_index": 23,
   "pub_count": 43,
   "top_papers": [
     {
       "title": "A realistic fish-habitat dataset to evaluate algorithms for underwater visual analysis",
-      "citations": 309,
+      "citations": 314,
       "year": "2020"
     },
     {
       "title": "Computer vision and deep learning for fish classification in underwater habitats: A survey",
-      "citations": 205,
+      "citations": 206,
       "year": "2022"
     },
     {
       "title": "Adaptive deep learning framework for robust unsupervised underwater image enhancement",
-      "citations": 129,
+      "citations": 131,
       "year": "2025"
     },
     {
@@ -26,7 +26,7 @@
     },
     {
       "title": "Automatic weight estimation of harvested fish from images",
-      "citations": 105,
+      "citations": 106,
       "year": "2019"
     }
   ],
